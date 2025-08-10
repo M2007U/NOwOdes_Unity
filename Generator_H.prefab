@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3503075447678768182
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2329982590159235292}
+  m_Layer: 0
+  m_Name: SpawnA
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2329982590159235292
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3503075447678768182}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -16, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3020299736989522544}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5450187798180596293
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3020299736989522544}
+  - component: {fileID: 1634483751035081213}
+  m_Layer: 0
+  m_Name: Generator_H
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3020299736989522544
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5450187798180596293}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2329982590159235292}
+  - {fileID: 8522671006436513276}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1634483751035081213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5450187798180596293}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4ccc7d625041141b330ba69137d553, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <ParticlePrefab>k__BackingField: {fileID: 849219811458147315, guid: ef83906fac9d8fe43bea86ccccaf39a7,
+    type: 3}
+  <ParticleMaxCount>k__BackingField: 40
+  <ParticlesList>k__BackingField: []
+  <TimerInterval>k__BackingField: 2
+  <SpawnerA>k__BackingField: {fileID: 3503075447678768182}
+  <SpawnerB>k__BackingField: {fileID: 8100779662726894257}
+  <ParticleLifeTimeFull>k__BackingField: {x: 5, y: 8}
+  <ParticleMeshMaterial>k__BackingField: {fileID: 2100000, guid: b154f7ab2f788d14cbcc926b93cb9302,
+    type: 2}
+  <ParticleLineMaterial>k__BackingField: {fileID: 2100000, guid: acea54767ef38474fb9fb504356e2765,
+    type: 2}
+  <ParticleLineWidthStartToEnd>k__BackingField: {x: 0.8, y: 0}
+  <ParticleLineConnectionMax>k__BackingField: 1
+  <ParticleConnectionRadius>k__BackingField: 3
+  <ParticleSwimVelocityMin>k__BackingField: {x: -4, y: 0, z: 3}
+  <ParticleSwimVelocityMax>k__BackingField: {x: 4, y: 0, z: 5}
+  <ParticleSwimTimerFull>k__BackingField: {x: 0.5, y: 1.5}
+  <ParticleCoreGravity>k__BackingField: 0
+  <ParticleChargeForce>k__BackingField: {x: 0, y: 0}
+--- !u!1 &8100779662726894257
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8522671006436513276}
+  m_Layer: 0
+  m_Name: SpawnB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8522671006436513276
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8100779662726894257}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 16, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3020299736989522544}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
